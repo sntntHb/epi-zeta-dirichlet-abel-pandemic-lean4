@@ -1,0 +1,34 @@
+{
+  "title": "Zeta–Dirichlet Epidemic Network Theory: Truncated Riemann-Zeta Scale-Free Threshold Collapse, Euler-Product Intervention Layering, Abel Summation-by-Parts Rollout Bounds, and Weighted Cauchy–Schwarz Heterogeneity (Riemann-8K–Inspired Lean 4 Formalization and 2020–2024 Global Excess-Mortality Validation)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Methodologically inspired by the structured intermediate-lemma proof architecture of the <code>Riemann-8K</code> analytic-number-theory Lean 4 corpus (Dec 2026), this work presents a standalone, machine-checked Lean 4.36.0 formalization (<code>ZetaDirichletAbelEpidemic.lean</code>, 2,103 lines, 196 theorems/lemmas, zero external imports beyond <code>Init</code>, zero non-standard axioms across 620 audited declarations) of four analytic-number-theory–inspired pillars of mathematical epidemiology over a custom ordered-field class (<code>ZetaEpidemicField</code>) instantiated on an exact rational quotient field (<code>RatQ</code>): (1) truncated Riemann-zeta scale-free threshold collapse (&lambda;<sub>c</sub>(2<sup>m</sup>, 3) &lt; 4/(2+m) via telescoping Z<sub>N</sub>(2) &lt; 2 and Oresme dyadic H<sub>2<sup>m</sup></sub> &ge; 1 + m/2); (2) Euler-product intervention layering sandwich (1 &minus; &sum;e<sub>k</sub> &le; &prod;(1 &minus; e<sub>k</sub>) &le; (1 + &sum;e<sub>k</sub>)<sup>&minus;1</sup>); (3) exact discrete Abel summation-by-parts and rollout timing dominance; and (4) algebraic weighted Cauchy–Schwarz heterogeneity (R<sub>0</sub><sup>net</sup> &ge; R<sub>0</sub><sup>hom</sup>) and weighted AM–HM bounds. Confronting these theorems with live 2020–2024 OWID/World Mortality Dataset/HMD open data (n = 117 paired countries; n = 125 peak-mortality countries), Delta-wave excess mortality dropped 66.2% (2.95&times;) between &lt;50% and &ge;75% end-2021 vaccination (+40.12% vs. +13.58%, Spearman &rho; = &minus;0.5365), early adopters (&ge;40% by Jul 1, 2021) experienced 2.23&times; lower Delta excess mortality (+16.04% vs. +35.71%, &rho; = &minus;0.5152), and cross-national peak excess mortality exhibits heavy-tailed heterogeneity &kappa; = 1.3728 &gt; 1. Scope note: machine-checked theorems verify deductive properties of idealized mathematical models and do not constitute a Formal Resolution of real-world pandemic control, nor is this repository part of Riemann-8K or a proof of the Riemann Hypothesis. Archived snapshot of GitHub repository <code>sntntHb/epi-zeta-dirichlet-abel-pandemic-lean4</code> (release <code>v1.0.0</code>).</p>",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "mathematical epidemiology",
+    "Lean 4",
+    "formal verification",
+    "scale-free networks",
+    "truncated Riemann zeta",
+    "Euler product",
+    "Abel summation by parts",
+    "weighted Cauchy-Schwarz",
+    "excess mortality",
+    "open-data validation"
+  ],
+  "license": "mit",
+  "language": "eng",
+  "access_right": "open",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sntntHb/epi-zeta-dirichlet-abel-pandemic-lean4",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,2032 @@
+{
+  "generated_utc": "2026-12-24T02:40:16.367079+00:00",
+  "datasets": {
+    "owid_covid_excess": {
+      "name": "Karlinsky & Kobak World Mortality Dataset / HMD / OWID Excess Mortality P-Scores (2020-2024)",
+      "url": "https://ourworldindata.org/grapher/excess-mortality-p-scores-average-baseline.csv?v=1&csvType=full&useColumnShortNames=true",
+      "citation": "Human Mortality Database (HMD) & World Mortality Dataset (Karlinsky & Kobak) via Our World in Data (2020-2024).",
+      "bytes": 495356,
+      "rows": 14529,
+      "sha256": "21b5c5ba1c4bbb0f300b78cd46e54cc0fbbd2d0b04435908f0b76a17f77a1b00"
+    },
+    "owid_covid_vacc": {
+      "name": "Our World in Data Global COVID-19 Vaccination Coverage (%, 2020-2024)",
+      "url": "https://ourworldindata.org/grapher/share-people-vaccinated-covid.csv?v=1&csvType=full&useColumnShortNames=true",
+      "citation": "Mathieu et al. / Our World in Data COVID-19 Vaccination Dataset (2020-2024).",
+      "bytes": 2827337,
+      "rows": 79011,
+      "sha256": "6a38a172f95a7cfa9056f0bda983d149ef9993425b249f61c88513eddca5f7f6"
+    }
+  },
+  "test1_excess_mortality_by_vacc": {
+    "n_countries": 117,
+    "spearman_end21_vacc_vs_delta": -0.5365,
+    "spearman_end21_vacc_vs_comb": -0.3238,
+    "delta_2021h2_by_end21_vacc": {
+      "vacc_lt_50": {
+        "n": 31,
+        "median_pscore": 40.12,
+        "mean_pscore": 43.06
+      },
+      "vacc_50_to_75": {
+        "n": 51,
+        "median_pscore": 26.09,
+        "mean_pscore": 30.29
+      },
+      "vacc_ge_75": {
+        "n": 35,
+        "median_pscore": 13.58,
+        "mean_pscore": 18.21
+      }
+    },
+    "comb_2021h2_2022h1_by_end21_vacc": {
+      "vacc_lt_50": {
+        "n": 31,
+        "median_pscore": 26.76,
+        "mean_pscore": 30.76
+      },
+      "vacc_50_to_75": {
+        "n": 51,
+        "median_pscore": 19.94,
+        "mean_pscore": 23.28
+      },
+      "vacc_ge_75": {
+        "n": 35,
+        "median_pscore": 14.49,
+        "mean_pscore": 19.21
+      }
+    },
+    "high_vacc_exceptions_comb_gt_20": [
+      {
+        "country": "Cuba",
+        "iso3": "CUB",
+        "vacc_end2021_pct": 94.5,
+        "vacc_mid2021_pct": 25.3,
+        "delta_mean_pscore": 95.53,
+        "comb_mean_pscore": 54.87
+      },
+      {
+        "country": "Aruba",
+        "iso3": "ABW",
+        "vacc_end2021_pct": 78.6,
+        "vacc_mid2021_pct": 63.0,
+        "delta_mean_pscore": 49.82,
+        "comb_mean_pscore": 49.82
+      },
+      {
+        "country": "Malaysia",
+        "iso3": "MYS",
+        "vacc_end2021_pct": 75.0,
+        "vacc_mid2021_pct": 17.7,
+        "delta_mean_pscore": 54.29,
+        "comb_mean_pscore": 39.6
+      },
+      {
+        "country": "Brunei",
+        "iso3": "BRN",
+        "vacc_end2021_pct": 89.1,
+        "vacc_mid2021_pct": 15.9,
+        "delta_mean_pscore": 20.55,
+        "comb_mean_pscore": 35.34
+      },
+      {
+        "country": "Costa Rica",
+        "iso3": "CRI",
+        "vacc_end2021_pct": 77.6,
+        "vacc_mid2021_pct": 32.1,
+        "delta_mean_pscore": 37.45,
+        "comb_mean_pscore": 33.41
+      },
+      {
+        "country": "Ecuador",
+        "iso3": "ECU",
+        "vacc_end2021_pct": 79.8,
+        "vacc_mid2021_pct": 19.2,
+        "delta_mean_pscore": 23.67,
+        "comb_mean_pscore": 28.19
+      },
+      {
+        "country": "Chile",
+        "iso3": "CHL",
+        "vacc_end2021_pct": 88.5,
+        "vacc_mid2021_pct": 65.6,
+        "delta_mean_pscore": 19.18,
+        "comb_mean_pscore": 28.05
+      },
+      {
+        "country": "United Arab Emirates",
+        "iso3": "ARE",
+        "vacc_end2021_pct": 96.5,
+        "vacc_mid2021_pct": 49.6,
+        "delta_mean_pscore": 21.13,
+        "comb_mean_pscore": 26.76
+      },
+      {
+        "country": "Singapore",
+        "iso3": "SGP",
+        "vacc_end2021_pct": 86.0,
+        "vacc_mid2021_pct": 60.8,
+        "delta_mean_pscore": 24.82,
+        "comb_mean_pscore": 26.46
+      },
+      {
+        "country": "South Korea",
+        "iso3": "KOR",
+        "vacc_end2021_pct": 84.9,
+        "vacc_mid2021_pct": 29.4,
+        "delta_mean_pscore": 16.07,
+        "comb_mean_pscore": 24.93
+      },
+      {
+        "country": "Maldives",
+        "iso3": "MDV",
+        "vacc_end2021_pct": 75.7,
+        "vacc_mid2021_pct": 60.5,
+        "delta_mean_pscore": 28.45,
+        "comb_mean_pscore": 23.49
+      },
+      {
+        "country": "Faroe Islands",
+        "iso3": "FRO",
+        "vacc_end2021_pct": 76.7,
+        "vacc_mid2021_pct": 52.9,
+        "delta_mean_pscore": 18.79,
+        "comb_mean_pscore": 22.7
+      },
+      {
+        "country": "Brazil",
+        "iso3": "BRA",
+        "vacc_end2021_pct": 79.0,
+        "vacc_mid2021_pct": 36.3,
+        "delta_mean_pscore": 20.42,
+        "comb_mean_pscore": 22.26
+      },
+      {
+        "country": "Malta",
+        "iso3": "MLT",
+        "vacc_end2021_pct": 84.2,
+        "vacc_mid2021_pct": 68.2,
+        "delta_mean_pscore": 23.97,
+        "comb_mean_pscore": 21.75
+      }
+    ],
+    "countries": [
+      {
+        "country": "Aruba",
+        "iso3": "ABW",
+        "vacc_end2021_pct": 78.6,
+        "vacc_mid2021_pct": 63.0,
+        "delta_mean_pscore": 49.82,
+        "comb_mean_pscore": 49.82
+      },
+      {
+        "country": "Albania",
+        "iso3": "ALB",
+        "vacc_end2021_pct": 40.4,
+        "vacc_mid2021_pct": 20.1,
+        "delta_mean_pscore": 36.64,
+        "comb_mean_pscore": 24.84
+      },
+      {
+        "country": "Andorra",
+        "iso3": "AND",
+        "vacc_end2021_pct": 71.6,
+        "vacc_mid2021_pct": 52.3,
+        "delta_mean_pscore": 15.58,
+        "comb_mean_pscore": 15.58
+      },
+      {
+        "country": "United Arab Emirates",
+        "iso3": "ARE",
+        "vacc_end2021_pct": 96.5,
+        "vacc_mid2021_pct": 49.6,
+        "delta_mean_pscore": 21.13,
+        "comb_mean_pscore": 26.76
+      },
+      {
+        "country": "Argentina",
+        "iso3": "ARG",
+        "vacc_end2021_pct": 85.5,
+        "vacc_mid2021_pct": 39.3,
+        "delta_mean_pscore": 10.93,
+        "comb_mean_pscore": 20.0
+      },
+      {
+        "country": "Armenia",
+        "iso3": "ARM",
+        "vacc_end2021_pct": 32.4,
+        "vacc_mid2021_pct": 2.0,
+        "delta_mean_pscore": 39.43,
+        "comb_mean_pscore": 21.12
+      },
+      {
+        "country": "Antigua and Barbuda",
+        "iso3": "ATG",
+        "vacc_end2021_pct": 67.1,
+        "vacc_mid2021_pct": 39.4,
+        "delta_mean_pscore": 18.18,
+        "comb_mean_pscore": 18.18
+      },
+      {
+        "country": "Australia",
+        "iso3": "AUS",
+        "vacc_end2021_pct": 78.0,
+        "vacc_mid2021_pct": 23.7,
+        "delta_mean_pscore": 6.55,
+        "comb_mean_pscore": 14.18
+      },
+      {
+        "country": "Austria",
+        "iso3": "AUT",
+        "vacc_end2021_pct": 74.0,
+        "vacc_mid2021_pct": 52.7,
+        "delta_mean_pscore": 16.04,
+        "comb_mean_pscore": 12.26
+      },
+      {
+        "country": "Azerbaijan",
+        "iso3": "AZE",
+        "vacc_end2021_pct": 50.2,
+        "vacc_mid2021_pct": 21.9,
+        "delta_mean_pscore": 45.82,
+        "comb_mean_pscore": 29.37
+      },
+      {
+        "country": "Belgium",
+        "iso3": "BEL",
+        "vacc_end2021_pct": 76.8,
+        "vacc_mid2021_pct": 63.2,
+        "delta_mean_pscore": 7.47,
+        "comb_mean_pscore": 5.64
+      },
+      {
+        "country": "Bulgaria",
+        "iso3": "BGR",
+        "vacc_end2021_pct": 27.9,
+        "vacc_mid2021_pct": 14.1,
+        "delta_mean_pscore": 47.43,
+        "comb_mean_pscore": 31.36
+      },
+      {
+        "country": "Bahamas",
+        "iso3": "BHS",
+        "vacc_end2021_pct": 39.5,
+        "vacc_mid2021_pct": 14.6,
+        "delta_mean_pscore": 85.1,
+        "comb_mean_pscore": 85.1
+      },
+      {
+        "country": "Bosnia and Herzegovina",
+        "iso3": "BIH",
+        "vacc_end2021_pct": 27.5,
+        "vacc_mid2021_pct": 9.4,
+        "delta_mean_pscore": 31.09,
+        "comb_mean_pscore": 21.46
+      },
+      {
+        "country": "Belarus",
+        "iso3": "BLR",
+        "vacc_end2021_pct": 47.5,
+        "vacc_mid2021_pct": 7.6,
+        "delta_mean_pscore": 64.86,
+        "comb_mean_pscore": 40.84
+      },
+      {
+        "country": "Belize",
+        "iso3": "BLZ",
+        "vacc_end2021_pct": 57.1,
+        "vacc_mid2021_pct": 21.7,
+        "delta_mean_pscore": 53.9,
+        "comb_mean_pscore": 38.84
+      },
+      {
+        "country": "Bermuda",
+        "iso3": "BMU",
+        "vacc_end2021_pct": 71.3,
+        "vacc_mid2021_pct": 63.6,
+        "delta_mean_pscore": 61.01,
+        "comb_mean_pscore": 38.12
+      },
+      {
+        "country": "Bolivia",
+        "iso3": "BOL",
+        "vacc_end2021_pct": 46.7,
+        "vacc_mid2021_pct": 16.0,
+        "delta_mean_pscore": 40.16,
+        "comb_mean_pscore": 52.69
+      },
+      {
+        "country": "Brazil",
+        "iso3": "BRA",
+        "vacc_end2021_pct": 79.0,
+        "vacc_mid2021_pct": 36.3,
+        "delta_mean_pscore": 20.42,
+        "comb_mean_pscore": 22.26
+      },
+      {
+        "country": "Barbados",
+        "iso3": "BRB",
+        "vacc_end2021_pct": 55.2,
+        "vacc_mid2021_pct": 33.8,
+        "delta_mean_pscore": 17.66,
+        "comb_mean_pscore": 28.93
+      },
+      {
+        "country": "Brunei",
+        "iso3": "BRN",
+        "vacc_end2021_pct": 89.1,
+        "vacc_mid2021_pct": 15.9,
+        "delta_mean_pscore": 20.55,
+        "comb_mean_pscore": 35.34
+      },
+      {
+        "country": "Bhutan",
+        "iso3": "BTN",
+        "vacc_end2021_pct": 75.5,
+        "vacc_mid2021_pct": 62.1,
+        "delta_mean_pscore": 0.43,
+        "comb_mean_pscore": 7.24
+      },
+      {
+        "country": "Botswana",
+        "iso3": "BWA",
+        "vacc_end2021_pct": 47.9,
+        "vacc_mid2021_pct": 6.5,
+        "delta_mean_pscore": 41.3,
+        "comb_mean_pscore": 27.29
+      },
+      {
+        "country": "Canada",
+        "iso3": "CAN",
+        "vacc_end2021_pct": 81.8,
+        "vacc_mid2021_pct": 66.7,
+        "delta_mean_pscore": 17.13,
+        "comb_mean_pscore": 17.34
+      },
+      {
+        "country": "Switzerland",
+        "iso3": "CHE",
+        "vacc_end2021_pct": 67.9,
+        "vacc_mid2021_pct": 50.0,
+        "delta_mean_pscore": 10.89,
+        "comb_mean_pscore": 9.04
+      },
+      {
+        "country": "Chile",
+        "iso3": "CHL",
+        "vacc_end2021_pct": 88.5,
+        "vacc_mid2021_pct": 65.6,
+        "delta_mean_pscore": 19.18,
+        "comb_mean_pscore": 28.05
+      },
+      {
+        "country": "Colombia",
+        "iso3": "COL",
+        "vacc_end2021_pct": 74.1,
+        "vacc_mid2021_pct": 22.5,
+        "delta_mean_pscore": 37.51,
+        "comb_mean_pscore": 34.0
+      },
+      {
+        "country": "Cape Verde",
+        "iso3": "CPV",
+        "vacc_end2021_pct": 58.3,
+        "vacc_mid2021_pct": 14.7,
+        "delta_mean_pscore": 16.01,
+        "comb_mean_pscore": 14.77
+      },
+      {
+        "country": "Costa Rica",
+        "iso3": "CRI",
+        "vacc_end2021_pct": 77.6,
+        "vacc_mid2021_pct": 32.1,
+        "delta_mean_pscore": 37.45,
+        "comb_mean_pscore": 33.41
+      },
+      {
+        "country": "Cuba",
+        "iso3": "CUB",
+        "vacc_end2021_pct": 94.5,
+        "vacc_mid2021_pct": 25.3,
+        "delta_mean_pscore": 95.53,
+        "comb_mean_pscore": 54.87
+      },
+      {
+        "country": "Cyprus",
+        "iso3": "CYP",
+        "vacc_end2021_pct": 68.2,
+        "vacc_mid2021_pct": 49.2,
+        "delta_mean_pscore": 35.22,
+        "comb_mean_pscore": 31.45
+      },
+      {
+        "country": "Czechia",
+        "iso3": "CZE",
+        "vacc_end2021_pct": 64.0,
+        "vacc_mid2021_pct": 48.0,
+        "delta_mean_pscore": 16.37,
+        "comb_mean_pscore": 10.89
+      },
+      {
+        "country": "Germany",
+        "iso3": "DEU",
+        "vacc_end2021_pct": 74.6,
+        "vacc_mid2021_pct": 56.6,
+        "delta_mean_pscore": 13.69,
+        "comb_mean_pscore": 10.4
+      },
+      {
+        "country": "Denmark",
+        "iso3": "DNK",
+        "vacc_end2021_pct": 79.5,
+        "vacc_mid2021_pct": 53.0,
+        "delta_mean_pscore": 13.58,
+        "comb_mean_pscore": 11.16
+      },
+      {
+        "country": "Dominican Republic",
+        "iso3": "DOM",
+        "vacc_end2021_pct": 61.8,
+        "vacc_mid2021_pct": 44.1,
+        "delta_mean_pscore": 15.1,
+        "comb_mean_pscore": 12.74
+      },
+      {
+        "country": "Algeria",
+        "iso3": "DZA",
+        "vacc_end2021_pct": 15.5,
+        "vacc_mid2021_pct": 0.2,
+        "delta_mean_pscore": 84.27,
+        "comb_mean_pscore": 53.15
+      },
+      {
+        "country": "Ecuador",
+        "iso3": "ECU",
+        "vacc_end2021_pct": 79.8,
+        "vacc_mid2021_pct": 19.2,
+        "delta_mean_pscore": 23.67,
+        "comb_mean_pscore": 28.19
+      },
+      {
+        "country": "Egypt",
+        "iso3": "EGY",
+        "vacc_end2021_pct": 29.4,
+        "vacc_mid2021_pct": 3.1,
+        "delta_mean_pscore": 27.93,
+        "comb_mean_pscore": 20.67
+      },
+      {
+        "country": "Spain",
+        "iso3": "ESP",
+        "vacc_end2021_pct": 82.9,
+        "vacc_mid2021_pct": 54.3,
+        "delta_mean_pscore": 10.54,
+        "comb_mean_pscore": 9.04
+      },
+      {
+        "country": "Estonia",
+        "iso3": "EST",
+        "vacc_end2021_pct": 62.4,
+        "vacc_mid2021_pct": 41.6,
+        "delta_mean_pscore": 22.46,
+        "comb_mean_pscore": 15.68
+      },
+      {
+        "country": "Finland",
+        "iso3": "FIN",
+        "vacc_end2021_pct": 76.8,
+        "vacc_mid2021_pct": 58.0,
+        "delta_mean_pscore": 14.15,
+        "comb_mean_pscore": 14.26
+      },
+      {
+        "country": "France",
+        "iso3": "FRA",
+        "vacc_end2021_pct": 80.3,
+        "vacc_mid2021_pct": 52.6,
+        "delta_mean_pscore": 8.59,
+        "comb_mean_pscore": 8.51
+      },
+      {
+        "country": "Faroe Islands",
+        "iso3": "FRO",
+        "vacc_end2021_pct": 76.7,
+        "vacc_mid2021_pct": 52.9,
+        "delta_mean_pscore": 18.79,
+        "comb_mean_pscore": 22.7
+      },
+      {
+        "country": "United Kingdom",
+        "iso3": "GBR",
+        "vacc_end2021_pct": 76.0,
+        "vacc_mid2021_pct": 66.0,
+        "delta_mean_pscore": 12.69,
+        "comb_mean_pscore": 7.95
+      },
+      {
+        "country": "Georgia",
+        "iso3": "GEO",
+        "vacc_end2021_pct": 35.9,
+        "vacc_mid2021_pct": 4.3,
+        "delta_mean_pscore": 46.66,
+        "comb_mean_pscore": 26.76
+      },
+      {
+        "country": "Gibraltar",
+        "iso3": "GIB",
+        "vacc_end2021_pct": 109.4,
+        "vacc_mid2021_pct": 104.3,
+        "delta_mean_pscore": -11.12,
+        "comb_mean_pscore": -6.23
+      },
+      {
+        "country": "Greece",
+        "iso3": "GRC",
+        "vacc_end2021_pct": 71.7,
+        "vacc_mid2021_pct": 46.9,
+        "delta_mean_pscore": 27.55,
+        "comb_mean_pscore": 22.49
+      },
+      {
+        "country": "Greenland",
+        "iso3": "GRL",
+        "vacc_end2021_pct": 72.2,
+        "vacc_mid2021_pct": 52.2,
+        "delta_mean_pscore": 15.7,
+        "comb_mean_pscore": 6.2
+      },
+      {
+        "country": "Guatemala",
+        "iso3": "GTM",
+        "vacc_end2021_pct": 36.6,
+        "vacc_mid2021_pct": 4.5,
+        "delta_mean_pscore": 61.89,
+        "comb_mean_pscore": 39.85
+      },
+      {
+        "country": "Hong Kong",
+        "iso3": "HKG",
+        "vacc_end2021_pct": 65.3,
+        "vacc_mid2021_pct": 30.6,
+        "delta_mean_pscore": 11.85,
+        "comb_mean_pscore": 29.97
+      },
+      {
+        "country": "Croatia",
+        "iso3": "HRV",
+        "vacc_end2021_pct": 57.8,
+        "vacc_mid2021_pct": 38.1,
+        "delta_mean_pscore": 26.25,
+        "comb_mean_pscore": 17.64
+      },
+      {
+        "country": "Hungary",
+        "iso3": "HUN",
+        "vacc_end2021_pct": 64.7,
+        "vacc_mid2021_pct": 56.7,
+        "delta_mean_pscore": 18.47,
+        "comb_mean_pscore": 10.83
+      },
+      {
+        "country": "Ireland",
+        "iso3": "IRL",
+        "vacc_end2021_pct": 77.0,
+        "vacc_mid2021_pct": 52.7,
+        "delta_mean_pscore": 17.4,
+        "comb_mean_pscore": 14.44
+      },
+      {
+        "country": "Iran",
+        "iso3": "IRN",
+        "vacc_end2021_pct": 66.5,
+        "vacc_mid2021_pct": 4.6,
+        "delta_mean_pscore": 59.18,
+        "comb_mean_pscore": 37.97
+      },
+      {
+        "country": "Iceland",
+        "iso3": "ISL",
+        "vacc_end2021_pct": 75.8,
+        "vacc_mid2021_pct": 68.3,
+        "delta_mean_pscore": 5.49,
+        "comb_mean_pscore": 14.49
+      },
+      {
+        "country": "Israel",
+        "iso3": "ISR",
+        "vacc_end2021_pct": 72.3,
+        "vacc_mid2021_pct": 62.1,
+        "delta_mean_pscore": 17.07,
+        "comb_mean_pscore": 17.47
+      },
+      {
+        "country": "Italy",
+        "iso3": "ITA",
+        "vacc_end2021_pct": 81.3,
+        "vacc_mid2021_pct": 58.2,
+        "delta_mean_pscore": 8.59,
+        "comb_mean_pscore": 8.01
+      },
+      {
+        "country": "Jamaica",
+        "iso3": "JAM",
+        "vacc_end2021_pct": 25.1,
+        "vacc_mid2021_pct": 6.1,
+        "delta_mean_pscore": 50.19,
+        "comb_mean_pscore": 33.05
+      },
+      {
+        "country": "Jordan",
+        "iso3": "JOR",
+        "vacc_end2021_pct": 38.5,
+        "vacc_mid2021_pct": 22.1,
+        "delta_mean_pscore": 26.42,
+        "comb_mean_pscore": 23.07
+      },
+      {
+        "country": "Japan",
+        "iso3": "JPN",
+        "vacc_end2021_pct": 81.0,
+        "vacc_mid2021_pct": 28.5,
+        "delta_mean_pscore": 9.98,
+        "comb_mean_pscore": 12.24
+      },
+      {
+        "country": "Kazakhstan",
+        "iso3": "KAZ",
+        "vacc_end2021_pct": 44.9,
+        "vacc_mid2021_pct": 17.0,
+        "delta_mean_pscore": 65.18,
+        "comb_mean_pscore": 34.6
+      },
+      {
+        "country": "Kyrgyzstan",
+        "iso3": "KGZ",
+        "vacc_end2021_pct": 17.7,
+        "vacc_mid2021_pct": 1.4,
+        "delta_mean_pscore": 25.83,
+        "comb_mean_pscore": 15.24
+      },
+      {
+        "country": "Saint Kitts and Nevis",
+        "iso3": "KNA",
+        "vacc_end2021_pct": 59.1,
+        "vacc_mid2021_pct": 49.1,
+        "delta_mean_pscore": 36.42,
+        "comb_mean_pscore": 31.84
+      },
+      {
+        "country": "South Korea",
+        "iso3": "KOR",
+        "vacc_end2021_pct": 84.9,
+        "vacc_mid2021_pct": 29.4,
+        "delta_mean_pscore": 16.07,
+        "comb_mean_pscore": 24.93
+      },
+      {
+        "country": "Kuwait",
+        "iso3": "KWT",
+        "vacc_end2021_pct": 72.7,
+        "vacc_mid2021_pct": 17.9,
+        "delta_mean_pscore": 62.12,
+        "comb_mean_pscore": 43.11
+      },
+      {
+        "country": "Lebanon",
+        "iso3": "LBN",
+        "vacc_end2021_pct": 39.2,
+        "vacc_mid2021_pct": 15.9,
+        "delta_mean_pscore": 25.33,
+        "comb_mean_pscore": 25.33
+      },
+      {
+        "country": "Liechtenstein",
+        "iso3": "LIE",
+        "vacc_end2021_pct": 66.5,
+        "vacc_mid2021_pct": 50.3,
+        "delta_mean_pscore": 4.46,
+        "comb_mean_pscore": 8.57
+      },
+      {
+        "country": "Lithuania",
+        "iso3": "LTU",
+        "vacc_end2021_pct": 68.1,
+        "vacc_mid2021_pct": 44.3,
+        "delta_mean_pscore": 26.11,
+        "comb_mean_pscore": 15.27
+      },
+      {
+        "country": "Luxembourg",
+        "iso3": "LUX",
+        "vacc_end2021_pct": 71.1,
+        "vacc_mid2021_pct": 52.6,
+        "delta_mean_pscore": 10.56,
+        "comb_mean_pscore": 9.22
+      },
+      {
+        "country": "Latvia",
+        "iso3": "LVA",
+        "vacc_end2021_pct": 69.9,
+        "vacc_mid2021_pct": 33.4,
+        "delta_mean_pscore": 28.84,
+        "comb_mean_pscore": 18.17
+      },
+      {
+        "country": "Macao",
+        "iso3": "MAC",
+        "vacc_end2021_pct": 70.0,
+        "vacc_mid2021_pct": 33.9,
+        "delta_mean_pscore": 10.34,
+        "comb_mean_pscore": 13.17
+      },
+      {
+        "country": "Monaco",
+        "iso3": "MCO",
+        "vacc_end2021_pct": 74.1,
+        "vacc_mid2021_pct": 51.8,
+        "delta_mean_pscore": 6.71,
+        "comb_mean_pscore": 4.19
+      },
+      {
+        "country": "Moldova",
+        "iso3": "MDA",
+        "vacc_end2021_pct": 32.6,
+        "vacc_mid2021_pct": 14.9,
+        "delta_mean_pscore": 21.49,
+        "comb_mean_pscore": 8.87
+      },
+      {
+        "country": "Maldives",
+        "iso3": "MDV",
+        "vacc_end2021_pct": 75.7,
+        "vacc_mid2021_pct": 60.5,
+        "delta_mean_pscore": 28.45,
+        "comb_mean_pscore": 23.49
+      },
+      {
+        "country": "Mexico",
+        "iso3": "MEX",
+        "vacc_end2021_pct": 63.7,
+        "vacc_mid2021_pct": 24.8,
+        "delta_mean_pscore": 55.82,
+        "comb_mean_pscore": 39.91
+      },
+      {
+        "country": "North Macedonia",
+        "iso3": "MKD",
+        "vacc_end2021_pct": 45.8,
+        "vacc_mid2021_pct": 18.2,
+        "delta_mean_pscore": 44.63,
+        "comb_mean_pscore": 30.35
+      },
+      {
+        "country": "Malta",
+        "iso3": "MLT",
+        "vacc_end2021_pct": 84.2,
+        "vacc_mid2021_pct": 68.2,
+        "delta_mean_pscore": 23.97,
+        "comb_mean_pscore": 21.75
+      },
+      {
+        "country": "Montenegro",
+        "iso3": "MNE",
+        "vacc_end2021_pct": 46.2,
+        "vacc_mid2021_pct": 24.6,
+        "delta_mean_pscore": 43.38,
+        "comb_mean_pscore": 30.36
+      },
+      {
+        "country": "Mongolia",
+        "iso3": "MNG",
+        "vacc_end2021_pct": 66.9,
+        "vacc_mid2021_pct": 60.2,
+        "delta_mean_pscore": 38.97,
+        "comb_mean_pscore": 23.03
+      },
+      {
+        "country": "Mauritius",
+        "iso3": "MUS",
+        "vacc_end2021_pct": 73.4,
+        "vacc_mid2021_pct": 38.1,
+        "delta_mean_pscore": 47.55,
+        "comb_mean_pscore": 38.46
+      },
+      {
+        "country": "Malaysia",
+        "iso3": "MYS",
+        "vacc_end2021_pct": 75.0,
+        "vacc_mid2021_pct": 17.7,
+        "delta_mean_pscore": 54.29,
+        "comb_mean_pscore": 39.6
+      },
+      {
+        "country": "Namibia",
+        "iso3": "NAM",
+        "vacc_end2021_pct": 12.0,
+        "vacc_mid2021_pct": 4.2,
+        "delta_mean_pscore": 21.13,
+        "comb_mean_pscore": 21.13
+      },
+      {
+        "country": "New Caledonia",
+        "iso3": "NCL",
+        "vacc_end2021_pct": 63.6,
+        "vacc_mid2021_pct": 20.7,
+        "delta_mean_pscore": 53.67,
+        "comb_mean_pscore": 40.59
+      },
+      {
+        "country": "Nicaragua",
+        "iso3": "NIC",
+        "vacc_end2021_pct": 72.5,
+        "vacc_mid2021_pct": 2.5,
+        "delta_mean_pscore": 73.72,
+        "comb_mean_pscore": 45.36
+      },
+      {
+        "country": "Netherlands",
+        "iso3": "NLD",
+        "vacc_end2021_pct": 69.3,
+        "vacc_mid2021_pct": 51.0,
+        "delta_mean_pscore": 19.34,
+        "comb_mean_pscore": 14.2
+      },
+      {
+        "country": "Norway",
+        "iso3": "NOR",
+        "vacc_end2021_pct": 78.7,
+        "vacc_mid2021_pct": 51.0,
+        "delta_mean_pscore": 12.37,
+        "comb_mean_pscore": 10.78
+      },
+      {
+        "country": "New Zealand",
+        "iso3": "NZL",
+        "vacc_end2021_pct": 77.4,
+        "vacc_mid2021_pct": 14.3,
+        "delta_mean_pscore": 5.46,
+        "comb_mean_pscore": 12.57
+      },
+      {
+        "country": "Oman",
+        "iso3": "OMN",
+        "vacc_end2021_pct": 66.0,
+        "vacc_mid2021_pct": 14.1,
+        "delta_mean_pscore": 39.02,
+        "comb_mean_pscore": 26.32
+      },
+      {
+        "country": "Peru",
+        "iso3": "PER",
+        "vacc_end2021_pct": 74.2,
+        "vacc_mid2021_pct": 13.9,
+        "delta_mean_pscore": 8.47,
+        "comb_mean_pscore": 18.79
+      },
+      {
+        "country": "Philippines",
+        "iso3": "PHL",
+        "vacc_end2021_pct": 49.2,
+        "vacc_mid2021_pct": 7.0,
+        "delta_mean_pscore": 64.58,
+        "comb_mean_pscore": 40.01
+      },
+      {
+        "country": "Poland",
+        "iso3": "POL",
+        "vacc_end2021_pct": 56.5,
+        "vacc_mid2021_pct": 44.2,
+        "delta_mean_pscore": 26.09,
+        "comb_mean_pscore": 19.94
+      },
+      {
+        "country": "Portugal",
+        "iso3": "PRT",
+        "vacc_end2021_pct": 90.2,
+        "vacc_mid2021_pct": 52.4,
+        "delta_mean_pscore": 11.69,
+        "comb_mean_pscore": 11.03
+      },
+      {
+        "country": "Paraguay",
+        "iso3": "PRY",
+        "vacc_end2021_pct": 51.3,
+        "vacc_mid2021_pct": 11.4,
+        "delta_mean_pscore": 32.91,
+        "comb_mean_pscore": 41.75
+      },
+      {
+        "country": "Palestine",
+        "iso3": "PSE",
+        "vacc_end2021_pct": 36.0,
+        "vacc_mid2021_pct": 9.6,
+        "delta_mean_pscore": 26.54,
+        "comb_mean_pscore": 26.54
+      },
+      {
+        "country": "French Polynesia",
+        "iso3": "PYF",
+        "vacc_end2021_pct": 60.6,
+        "vacc_mid2021_pct": 25.4,
+        "delta_mean_pscore": 97.29,
+        "comb_mean_pscore": 54.74
+      },
+      {
+        "country": "Qatar",
+        "iso3": "QAT",
+        "vacc_end2021_pct": 81.6,
+        "vacc_mid2021_pct": 59.8,
+        "delta_mean_pscore": 7.62,
+        "comb_mean_pscore": 11.84
+      },
+      {
+        "country": "Romania",
+        "iso3": "ROU",
+        "vacc_end2021_pct": 28.6,
+        "vacc_mid2021_pct": 24.7,
+        "delta_mean_pscore": 40.12,
+        "comb_mean_pscore": 23.13
+      },
+      {
+        "country": "Russia",
+        "iso3": "RUS",
+        "vacc_end2021_pct": 50.7,
+        "vacc_mid2021_pct": 16.0,
+        "delta_mean_pscore": 49.72,
+        "comb_mean_pscore": 27.61
+      },
+      {
+        "country": "Singapore",
+        "iso3": "SGP",
+        "vacc_end2021_pct": 86.0,
+        "vacc_mid2021_pct": 60.8,
+        "delta_mean_pscore": 24.82,
+        "comb_mean_pscore": 26.46
+      },
+      {
+        "country": "San Marino",
+        "iso3": "SMR",
+        "vacc_end2021_pct": 71.3,
+        "vacc_mid2021_pct": 63.8,
+        "delta_mean_pscore": 26.47,
+        "comb_mean_pscore": 15.58
+      },
+      {
+        "country": "Serbia",
+        "iso3": "SRB",
+        "vacc_end2021_pct": 48.7,
+        "vacc_mid2021_pct": 39.7,
+        "delta_mean_pscore": 42.82,
+        "comb_mean_pscore": 27.63
+      },
+      {
+        "country": "Suriname",
+        "iso3": "SUR",
+        "vacc_end2021_pct": 42.0,
+        "vacc_mid2021_pct": 25.9,
+        "delta_mean_pscore": 66.05,
+        "comb_mean_pscore": 50.17
+      },
+      {
+        "country": "Slovakia",
+        "iso3": "SVK",
+        "vacc_end2021_pct": 46.1,
+        "vacc_mid2021_pct": 37.7,
+        "delta_mean_pscore": 30.54,
+        "comb_mean_pscore": 20.91
+      },
+      {
+        "country": "Slovenia",
+        "iso3": "SVN",
+        "vacc_end2021_pct": 59.1,
+        "vacc_mid2021_pct": 39.8,
+        "delta_mean_pscore": 18.7,
+        "comb_mean_pscore": 13.95
+      },
+      {
+        "country": "Sweden",
+        "iso3": "SWE",
+        "vacc_end2021_pct": 72.4,
+        "vacc_mid2021_pct": 45.6,
+        "delta_mean_pscore": 2.19,
+        "comb_mean_pscore": 1.55
+      },
+      {
+        "country": "Seychelles",
+        "iso3": "SYC",
+        "vacc_end2021_pct": 65.6,
+        "vacc_mid2021_pct": 56.5,
+        "delta_mean_pscore": 15.28,
+        "comb_mean_pscore": 23.62
+      },
+      {
+        "country": "Thailand",
+        "iso3": "THA",
+        "vacc_end2021_pct": 71.7,
+        "vacc_mid2021_pct": 10.3,
+        "delta_mean_pscore": 25.48,
+        "comb_mean_pscore": 24.55
+      },
+      {
+        "country": "Tajikistan",
+        "iso3": "TJK",
+        "vacc_end2021_pct": 36.4,
+        "vacc_mid2021_pct": 2.0,
+        "delta_mean_pscore": 35.71,
+        "comb_mean_pscore": 14.19
+      },
+      {
+        "country": "Tunisia",
+        "iso3": "TUN",
+        "vacc_end2021_pct": 56.8,
+        "vacc_mid2021_pct": 10.9,
+        "delta_mean_pscore": 59.96,
+        "comb_mean_pscore": 37.84
+      },
+      {
+        "country": "Turkey",
+        "iso3": "TUR",
+        "vacc_end2021_pct": 65.4,
+        "vacc_mid2021_pct": 40.6,
+        "delta_mean_pscore": 46.36,
+        "comb_mean_pscore": 34.6
+      },
+      {
+        "country": "Taiwan",
+        "iso3": "TWN",
+        "vacc_end2021_pct": 79.9,
+        "vacc_mid2021_pct": 8.7,
+        "delta_mean_pscore": 7.74,
+        "comb_mean_pscore": 12.46
+      },
+      {
+        "country": "Ukraine",
+        "iso3": "UKR",
+        "vacc_end2021_pct": 35.8,
+        "vacc_mid2021_pct": 4.9,
+        "delta_mean_pscore": 28.6,
+        "comb_mean_pscore": 24.54
+      },
+      {
+        "country": "Uruguay",
+        "iso3": "URY",
+        "vacc_end2021_pct": 81.5,
+        "vacc_mid2021_pct": 67.7,
+        "delta_mean_pscore": 5.87,
+        "comb_mean_pscore": 17.72
+      },
+      {
+        "country": "United States",
+        "iso3": "USA",
+        "vacc_end2021_pct": 71.5,
+        "vacc_mid2021_pct": 53.8,
+        "delta_mean_pscore": 29.65,
+        "comb_mean_pscore": 23.74
+      },
+      {
+        "country": "Uzbekistan",
+        "iso3": "UZB",
+        "vacc_end2021_pct": 51.7,
+        "vacc_mid2021_pct": 4.6,
+        "delta_mean_pscore": 21.03,
+        "comb_mean_pscore": 14.58
+      },
+      {
+        "country": "Saint Vincent and the Grenadines",
+        "iso3": "VCT",
+        "vacc_end2021_pct": 32.8,
+        "vacc_mid2021_pct": 14.2,
+        "delta_mean_pscore": 38.8,
+        "comb_mean_pscore": 38.8
+      },
+      {
+        "country": "South Africa",
+        "iso3": "ZAF",
+        "vacc_end2021_pct": 30.3,
+        "vacc_mid2021_pct": 5.1,
+        "delta_mean_pscore": 30.89,
+        "comb_mean_pscore": 20.56
+      }
+    ]
+  },
+  "test2_abel_early_rollout": {
+    "n_countries": 117,
+    "spearman_mid21_speed_vs_delta": -0.5152,
+    "by_mid2021_rollout_speed": {
+      "slow_lt_15pct": {
+        "n": 31,
+        "median_pscore": 35.71,
+        "mean_pscore": 39.44
+      },
+      "moderate_15_to_40pct": {
+        "n": 37,
+        "median_pscore": 37.45,
+        "mean_pscore": 37.62
+      },
+      "fast_ge_40pct": {
+        "n": 49,
+        "median_pscore": 16.04,
+        "mean_pscore": 18.42
+      }
+    },
+    "lowest_delta_fast_adopters": [
+      {
+        "country": "Gibraltar",
+        "iso3": "GIB",
+        "vacc_end2021_pct": 109.4,
+        "vacc_mid2021_pct": 104.3,
+        "delta_mean_pscore": -11.12,
+        "comb_mean_pscore": -6.23
+      },
+      {
+        "country": "Bhutan",
+        "iso3": "BTN",
+        "vacc_end2021_pct": 75.5,
+        "vacc_mid2021_pct": 62.1,
+        "delta_mean_pscore": 0.43,
+        "comb_mean_pscore": 7.24
+      },
+      {
+        "country": "Sweden",
+        "iso3": "SWE",
+        "vacc_end2021_pct": 72.4,
+        "vacc_mid2021_pct": 45.6,
+        "delta_mean_pscore": 2.19,
+        "comb_mean_pscore": 1.55
+      },
+      {
+        "country": "Liechtenstein",
+        "iso3": "LIE",
+        "vacc_end2021_pct": 66.5,
+        "vacc_mid2021_pct": 50.3,
+        "delta_mean_pscore": 4.46,
+        "comb_mean_pscore": 8.57
+      },
+      {
+        "country": "Iceland",
+        "iso3": "ISL",
+        "vacc_end2021_pct": 75.8,
+        "vacc_mid2021_pct": 68.3,
+        "delta_mean_pscore": 5.49,
+        "comb_mean_pscore": 14.49
+      },
+      {
+        "country": "Uruguay",
+        "iso3": "URY",
+        "vacc_end2021_pct": 81.5,
+        "vacc_mid2021_pct": 67.7,
+        "delta_mean_pscore": 5.87,
+        "comb_mean_pscore": 17.72
+      }
+    ],
+    "highest_delta_slow_adopters": [
+      {
+        "country": "Bahamas",
+        "iso3": "BHS",
+        "vacc_end2021_pct": 39.5,
+        "vacc_mid2021_pct": 14.6,
+        "delta_mean_pscore": 85.1,
+        "comb_mean_pscore": 85.1
+      },
+      {
+        "country": "Algeria",
+        "iso3": "DZA",
+        "vacc_end2021_pct": 15.5,
+        "vacc_mid2021_pct": 0.2,
+        "delta_mean_pscore": 84.27,
+        "comb_mean_pscore": 53.15
+      },
+      {
+        "country": "Nicaragua",
+        "iso3": "NIC",
+        "vacc_end2021_pct": 72.5,
+        "vacc_mid2021_pct": 2.5,
+        "delta_mean_pscore": 73.72,
+        "comb_mean_pscore": 45.36
+      },
+      {
+        "country": "Belarus",
+        "iso3": "BLR",
+        "vacc_end2021_pct": 47.5,
+        "vacc_mid2021_pct": 7.6,
+        "delta_mean_pscore": 64.86,
+        "comb_mean_pscore": 40.84
+      },
+      {
+        "country": "Philippines",
+        "iso3": "PHL",
+        "vacc_end2021_pct": 49.2,
+        "vacc_mid2021_pct": 7.0,
+        "delta_mean_pscore": 64.58,
+        "comb_mean_pscore": 40.01
+      },
+      {
+        "country": "Guatemala",
+        "iso3": "GTM",
+        "vacc_end2021_pct": 36.6,
+        "vacc_mid2021_pct": 4.5,
+        "delta_mean_pscore": 61.89,
+        "comb_mean_pscore": 39.85
+      }
+    ]
+  },
+  "test3_cauchy_schwarz_heavy_tail_peaks": {
+    "n_countries": 125,
+    "mean_peak_pscore": 114.4,
+    "median_peak_pscore": 94.32,
+    "second_moment_peak": 17965.23,
+    "cauchy_schwarz_kappa_m2_over_m1sq": 1.3728,
+    "empirical_cv2": 0.3728,
+    "top10_heavy_tail_peaks": [
+      {
+        "country": "Ecuador",
+        "iso3": "ECU",
+        "peak_pscore_2020_2022": 417.46
+      },
+      {
+        "country": "Guadeloupe",
+        "iso3": "GLP",
+        "peak_pscore_2020_2022": 400.0
+      },
+      {
+        "country": "French Polynesia",
+        "iso3": "PYF",
+        "peak_pscore_2020_2022": 326.32
+      },
+      {
+        "country": "Macao",
+        "iso3": "MAC",
+        "peak_pscore_2020_2022": 295.27
+      },
+      {
+        "country": "Mayotte",
+        "iso3": "MYT",
+        "peak_pscore_2020_2022": 283.33
+      },
+      {
+        "country": "Bolivia",
+        "iso3": "BOL",
+        "peak_pscore_2020_2022": 273.21
+      },
+      {
+        "country": "Peru",
+        "iso3": "PER",
+        "peak_pscore_2020_2022": 242.72
+      },
+      {
+        "country": "Martinique",
+        "iso3": "MTQ",
+        "peak_pscore_2020_2022": 233.84
+      },
+      {
+        "country": "Cuba",
+        "iso3": "CUB",
+        "peak_pscore_2020_2022": 223.4
+      },
+      {
+        "country": "Algeria",
+        "iso3": "DZA",
+        "peak_pscore_2020_2022": 220.14
+      }
+    ],
+    "all_peaks": [
+      {
+        "country": "Aruba",
+        "iso3": "ABW",
+        "peak_pscore_2020_2022": 108.33
+      },
+      {
+        "country": "Albania",
+        "iso3": "ALB",
+        "peak_pscore_2020_2022": 118.46
+      },
+      {
+        "country": "Andorra",
+        "iso3": "AND",
+        "peak_pscore_2020_2022": 163.16
+      },
+      {
+        "country": "United Arab Emirates",
+        "iso3": "ARE",
+        "peak_pscore_2020_2022": 125.07
+      },
+      {
+        "country": "Argentina",
+        "iso3": "ARG",
+        "peak_pscore_2020_2022": 82.57
+      },
+      {
+        "country": "Armenia",
+        "iso3": "ARM",
+        "peak_pscore_2020_2022": 161.57
+      },
+      {
+        "country": "Antigua and Barbuda",
+        "iso3": "ATG",
+        "peak_pscore_2020_2022": 119.41
+      },
+      {
+        "country": "Australia",
+        "iso3": "AUS",
+        "peak_pscore_2020_2022": 36.93
+      },
+      {
+        "country": "Austria",
+        "iso3": "AUT",
+        "peak_pscore_2020_2022": 58.7
+      },
+      {
+        "country": "Azerbaijan",
+        "iso3": "AZE",
+        "peak_pscore_2020_2022": 198.56
+      },
+      {
+        "country": "Belgium",
+        "iso3": "BEL",
+        "peak_pscore_2020_2022": 104.85
+      },
+      {
+        "country": "Bulgaria",
+        "iso3": "BGR",
+        "peak_pscore_2020_2022": 125.13
+      },
+      {
+        "country": "Bahamas",
+        "iso3": "BHS",
+        "peak_pscore_2020_2022": 149.29
+      },
+      {
+        "country": "Bosnia and Herzegovina",
+        "iso3": "BIH",
+        "peak_pscore_2020_2022": 97.19
+      },
+      {
+        "country": "Belarus",
+        "iso3": "BLR",
+        "peak_pscore_2020_2022": 113.22
+      },
+      {
+        "country": "Belize",
+        "iso3": "BLZ",
+        "peak_pscore_2020_2022": 100.51
+      },
+      {
+        "country": "Bermuda",
+        "iso3": "BMU",
+        "peak_pscore_2020_2022": 170.72
+      },
+      {
+        "country": "Bolivia",
+        "iso3": "BOL",
+        "peak_pscore_2020_2022": 273.21
+      },
+      {
+        "country": "Brazil",
+        "iso3": "BRA",
+        "peak_pscore_2020_2022": 91.09
+      },
+      {
+        "country": "Barbados",
+        "iso3": "BRB",
+        "peak_pscore_2020_2022": 101.34
+      },
+      {
+        "country": "Brunei",
+        "iso3": "BRN",
+        "peak_pscore_2020_2022": 153.65
+      },
+      {
+        "country": "Bhutan",
+        "iso3": "BTN",
+        "peak_pscore_2020_2022": 46.98
+      },
+      {
+        "country": "Botswana",
+        "iso3": "BWA",
+        "peak_pscore_2020_2022": 106.63
+      },
+      {
+        "country": "Canada",
+        "iso3": "CAN",
+        "peak_pscore_2020_2022": 33.25
+      },
+      {
+        "country": "Switzerland",
+        "iso3": "CHE",
+        "peak_pscore_2020_2022": 69.89
+      },
+      {
+        "country": "Chile",
+        "iso3": "CHL",
+        "peak_pscore_2020_2022": 76.82
+      },
+      {
+        "country": "Colombia",
+        "iso3": "COL",
+        "peak_pscore_2020_2022": 135.83
+      },
+      {
+        "country": "Cape Verde",
+        "iso3": "CPV",
+        "peak_pscore_2020_2022": 54.51
+      },
+      {
+        "country": "Costa Rica",
+        "iso3": "CRI",
+        "peak_pscore_2020_2022": 69.19
+      },
+      {
+        "country": "Cuba",
+        "iso3": "CUB",
+        "peak_pscore_2020_2022": 223.4
+      },
+      {
+        "country": "Cyprus",
+        "iso3": "CYP",
+        "peak_pscore_2020_2022": 77.88
+      },
+      {
+        "country": "Czechia",
+        "iso3": "CZE",
+        "peak_pscore_2020_2022": 108.07
+      },
+      {
+        "country": "Germany",
+        "iso3": "DEU",
+        "peak_pscore_2020_2022": 53.65
+      },
+      {
+        "country": "Denmark",
+        "iso3": "DNK",
+        "peak_pscore_2020_2022": 34.56
+      },
+      {
+        "country": "Dominican Republic",
+        "iso3": "DOM",
+        "peak_pscore_2020_2022": 50.0
+      },
+      {
+        "country": "Algeria",
+        "iso3": "DZA",
+        "peak_pscore_2020_2022": 220.14
+      },
+      {
+        "country": "Ecuador",
+        "iso3": "ECU",
+        "peak_pscore_2020_2022": 417.46
+      },
+      {
+        "country": "Egypt",
+        "iso3": "EGY",
+        "peak_pscore_2020_2022": 82.36
+      },
+      {
+        "country": "Spain",
+        "iso3": "ESP",
+        "peak_pscore_2020_2022": 158.25
+      },
+      {
+        "country": "Estonia",
+        "iso3": "EST",
+        "peak_pscore_2020_2022": 48.25
+      },
+      {
+        "country": "Finland",
+        "iso3": "FIN",
+        "peak_pscore_2020_2022": 32.79
+      },
+      {
+        "country": "France",
+        "iso3": "FRA",
+        "peak_pscore_2020_2022": 65.24
+      },
+      {
+        "country": "Faroe Islands",
+        "iso3": "FRO",
+        "peak_pscore_2020_2022": 57.41
+      },
+      {
+        "country": "United Kingdom",
+        "iso3": "GBR",
+        "peak_pscore_2020_2022": 108.4
+      },
+      {
+        "country": "Georgia",
+        "iso3": "GEO",
+        "peak_pscore_2020_2022": 62.24
+      },
+      {
+        "country": "Gibraltar",
+        "iso3": "GIB",
+        "peak_pscore_2020_2022": 186.62
+      },
+      {
+        "country": "Guadeloupe",
+        "iso3": "GLP",
+        "peak_pscore_2020_2022": 400.0
+      },
+      {
+        "country": "Greece",
+        "iso3": "GRC",
+        "peak_pscore_2020_2022": 66.07
+      },
+      {
+        "country": "Greenland",
+        "iso3": "GRL",
+        "peak_pscore_2020_2022": 44.67
+      },
+      {
+        "country": "Guatemala",
+        "iso3": "GTM",
+        "peak_pscore_2020_2022": 146.39
+      },
+      {
+        "country": "French Guiana",
+        "iso3": "GUF",
+        "peak_pscore_2020_2022": 155.81
+      },
+      {
+        "country": "Hong Kong",
+        "iso3": "HKG",
+        "peak_pscore_2020_2022": 184.05
+      },
+      {
+        "country": "Croatia",
+        "iso3": "HRV",
+        "peak_pscore_2020_2022": 79.88
+      },
+      {
+        "country": "Hungary",
+        "iso3": "HUN",
+        "peak_pscore_2020_2022": 74.95
+      },
+      {
+        "country": "Ireland",
+        "iso3": "IRL",
+        "peak_pscore_2020_2022": 59.32
+      },
+      {
+        "country": "Iran",
+        "iso3": "IRN",
+        "peak_pscore_2020_2022": 179.12
+      },
+      {
+        "country": "Iceland",
+        "iso3": "ISL",
+        "peak_pscore_2020_2022": 78.9
+      },
+      {
+        "country": "Israel",
+        "iso3": "ISR",
+        "peak_pscore_2020_2022": 48.96
+      },
+      {
+        "country": "Italy",
+        "iso3": "ITA",
+        "peak_pscore_2020_2022": 84.9
+      },
+      {
+        "country": "Jamaica",
+        "iso3": "JAM",
+        "peak_pscore_2020_2022": 178.02
+      },
+      {
+        "country": "Jordan",
+        "iso3": "JOR",
+        "peak_pscore_2020_2022": 132.39
+      },
+      {
+        "country": "Japan",
+        "iso3": "JPN",
+        "peak_pscore_2020_2022": 29.08
+      },
+      {
+        "country": "Kazakhstan",
+        "iso3": "KAZ",
+        "peak_pscore_2020_2022": 143.82
+      },
+      {
+        "country": "Kyrgyzstan",
+        "iso3": "KGZ",
+        "peak_pscore_2020_2022": 70.98
+      },
+      {
+        "country": "Saint Kitts and Nevis",
+        "iso3": "KNA",
+        "peak_pscore_2020_2022": 89.04
+      },
+      {
+        "country": "South Korea",
+        "iso3": "KOR",
+        "peak_pscore_2020_2022": 88.65
+      },
+      {
+        "country": "Kuwait",
+        "iso3": "KWT",
+        "peak_pscore_2020_2022": 175.35
+      },
+      {
+        "country": "Lebanon",
+        "iso3": "LBN",
+        "peak_pscore_2020_2022": 74.98
+      },
+      {
+        "country": "Liechtenstein",
+        "iso3": "LIE",
+        "peak_pscore_2020_2022": 138.53
+      },
+      {
+        "country": "Lithuania",
+        "iso3": "LTU",
+        "peak_pscore_2020_2022": 75.19
+      },
+      {
+        "country": "Luxembourg",
+        "iso3": "LUX",
+        "peak_pscore_2020_2022": 80.59
+      },
+      {
+        "country": "Latvia",
+        "iso3": "LVA",
+        "peak_pscore_2020_2022": 76.5
+      },
+      {
+        "country": "Macao",
+        "iso3": "MAC",
+        "peak_pscore_2020_2022": 295.27
+      },
+      {
+        "country": "Monaco",
+        "iso3": "MCO",
+        "peak_pscore_2020_2022": 54.35
+      },
+      {
+        "country": "Moldova",
+        "iso3": "MDA",
+        "peak_pscore_2020_2022": 51.31
+      },
+      {
+        "country": "Maldives",
+        "iso3": "MDV",
+        "peak_pscore_2020_2022": 94.32
+      },
+      {
+        "country": "Mexico",
+        "iso3": "MEX",
+        "peak_pscore_2020_2022": 196.08
+      },
+      {
+        "country": "North Macedonia",
+        "iso3": "MKD",
+        "peak_pscore_2020_2022": 132.96
+      },
+      {
+        "country": "Malta",
+        "iso3": "MLT",
+        "peak_pscore_2020_2022": 59.86
+      },
+      {
+        "country": "Montenegro",
+        "iso3": "MNE",
+        "peak_pscore_2020_2022": 92.69
+      },
+      {
+        "country": "Mongolia",
+        "iso3": "MNG",
+        "peak_pscore_2020_2022": 64.81
+      },
+      {
+        "country": "Martinique",
+        "iso3": "MTQ",
+        "peak_pscore_2020_2022": 233.84
+      },
+      {
+        "country": "Mauritius",
+        "iso3": "MUS",
+        "peak_pscore_2020_2022": 116.87
+      },
+      {
+        "country": "Malaysia",
+        "iso3": "MYS",
+        "peak_pscore_2020_2022": 93.08
+      },
+      {
+        "country": "Mayotte",
+        "iso3": "MYT",
+        "peak_pscore_2020_2022": 283.33
+      },
+      {
+        "country": "Namibia",
+        "iso3": "NAM",
+        "peak_pscore_2020_2022": 110.79
+      },
+      {
+        "country": "New Caledonia",
+        "iso3": "NCL",
+        "peak_pscore_2020_2022": 149.21
+      },
+      {
+        "country": "Nicaragua",
+        "iso3": "NIC",
+        "peak_pscore_2020_2022": 206.34
+      },
+      {
+        "country": "Netherlands",
+        "iso3": "NLD",
+        "peak_pscore_2020_2022": 75.09
+      },
+      {
+        "country": "Norway",
+        "iso3": "NOR",
+        "peak_pscore_2020_2022": 27.93
+      },
+      {
+        "country": "New Zealand",
+        "iso3": "NZL",
+        "peak_pscore_2020_2022": 32.71
+      },
+      {
+        "country": "Oman",
+        "iso3": "OMN",
+        "peak_pscore_2020_2022": 160.22
+      },
+      {
+        "country": "Panama",
+        "iso3": "PAN",
+        "peak_pscore_2020_2022": 108.83
+      },
+      {
+        "country": "Peru",
+        "iso3": "PER",
+        "peak_pscore_2020_2022": 242.72
+      },
+      {
+        "country": "Philippines",
+        "iso3": "PHL",
+        "peak_pscore_2020_2022": 142.57
+      },
+      {
+        "country": "Poland",
+        "iso3": "POL",
+        "peak_pscore_2020_2022": 116.68
+      },
+      {
+        "country": "Puerto Rico",
+        "iso3": "PRI",
+        "peak_pscore_2020_2022": 39.26
+      },
+      {
+        "country": "Portugal",
+        "iso3": "PRT",
+        "peak_pscore_2020_2022": 76.45
+      },
+      {
+        "country": "Paraguay",
+        "iso3": "PRY",
+        "peak_pscore_2020_2022": 179.59
+      },
+      {
+        "country": "Palestine",
+        "iso3": "PSE",
+        "peak_pscore_2020_2022": 78.33
+      },
+      {
+        "country": "French Polynesia",
+        "iso3": "PYF",
+        "peak_pscore_2020_2022": 326.32
+      },
+      {
+        "country": "Qatar",
+        "iso3": "QAT",
+        "peak_pscore_2020_2022": 108.55
+      },
+      {
+        "country": "Reunion",
+        "iso3": "REU",
+        "peak_pscore_2020_2022": 89.22
+      },
+      {
+        "country": "Romania",
+        "iso3": "ROU",
+        "peak_pscore_2020_2022": 131.16
+      },
+      {
+        "country": "Russia",
+        "iso3": "RUS",
+        "peak_pscore_2020_2022": 73.23
+      },
+      {
+        "country": "Singapore",
+        "iso3": "SGP",
+        "peak_pscore_2020_2022": 49.59
+      },
+      {
+        "country": "El Salvador",
+        "iso3": "SLV",
+        "peak_pscore_2020_2022": 118.55
+      },
+      {
+        "country": "San Marino",
+        "iso3": "SMR",
+        "peak_pscore_2020_2022": 135.85
+      },
+      {
+        "country": "Serbia",
+        "iso3": "SRB",
+        "peak_pscore_2020_2022": 91.44
+      },
+      {
+        "country": "Suriname",
+        "iso3": "SUR",
+        "peak_pscore_2020_2022": 129.79
+      },
+      {
+        "country": "Slovakia",
+        "iso3": "SVK",
+        "peak_pscore_2020_2022": 94.32
+      },
+      {
+        "country": "Slovenia",
+        "iso3": "SVN",
+        "peak_pscore_2020_2022": 112.67
+      },
+      {
+        "country": "Sweden",
+        "iso3": "SWE",
+        "peak_pscore_2020_2022": 46.62
+      },
+      {
+        "country": "Seychelles",
+        "iso3": "SYC",
+        "peak_pscore_2020_2022": 79.61
+      },
+      {
+        "country": "Thailand",
+        "iso3": "THA",
+        "peak_pscore_2020_2022": 42.24
+      },
+      {
+        "country": "Tajikistan",
+        "iso3": "TJK",
+        "peak_pscore_2020_2022": 123.68
+      },
+      {
+        "country": "Tunisia",
+        "iso3": "TUN",
+        "peak_pscore_2020_2022": 166.71
+      },
+      {
+        "country": "Turkey",
+        "iso3": "TUR",
+        "peak_pscore_2020_2022": 66.27
+      },
+      {
+        "country": "Taiwan",
+        "iso3": "TWN",
+        "peak_pscore_2020_2022": 54.76
+      },
+      {
+        "country": "Ukraine",
+        "iso3": "UKR",
+        "peak_pscore_2020_2022": 80.88
+      },
+      {
+        "country": "Uruguay",
+        "iso3": "URY",
+        "peak_pscore_2020_2022": 78.05
+      },
+      {
+        "country": "United States",
+        "iso3": "USA",
+        "peak_pscore_2020_2022": 51.64
+      },
+      {
+        "country": "Uzbekistan",
+        "iso3": "UZB",
+        "peak_pscore_2020_2022": 73.09
+      },
+      {
+        "country": "Saint Vincent and the Grenadines",
+        "iso3": "VCT",
+        "peak_pscore_2020_2022": 106.41
+      },
+      {
+        "country": "South Africa",
+        "iso3": "ZAF",
+        "peak_pscore_2020_2022": 164.52
+      }
+    ]
+  },
+  "test4_theoretical_benchmarks": {
+    "zeta_gamma3_dyadic_collapse": [
+      {
+        "m": 1,
+        "N": 2,
+        "Z_N_2": 1.25,
+        "H_N": 1.5,
+        "exact_lambda_c": 0.83333,
+        "proved_upper_bound_4_over_2_plus_m": 1.33333
+      },
+      {
+        "m": 2,
+        "N": 4,
+        "Z_N_2": 1.42361,
+        "H_N": 2.08333,
+        "exact_lambda_c": 0.68333,
+        "proved_upper_bound_4_over_2_plus_m": 1.0
+      },
+      {
+        "m": 3,
+        "N": 8,
+        "Z_N_2": 1.52742,
+        "H_N": 2.71786,
+        "exact_lambda_c": 0.56199,
+        "proved_upper_bound_4_over_2_plus_m": 0.8
+      },
+      {
+        "m": 4,
+        "N": 16,
+        "Z_N_2": 1.58435,
+        "H_N": 3.38073,
+        "exact_lambda_c": 0.46864,
+        "proved_upper_bound_4_over_2_plus_m": 0.66667
+      },
+      {
+        "m": 5,
+        "N": 32,
+        "Z_N_2": 1.61417,
+        "H_N": 4.0585,
+        "exact_lambda_c": 0.39773,
+        "proved_upper_bound_4_over_2_plus_m": 0.57143
+      },
+      {
+        "m": 6,
+        "N": 64,
+        "Z_N_2": 1.62943,
+        "H_N": 4.74389,
+        "exact_lambda_c": 0.34348,
+        "proved_upper_bound_4_over_2_plus_m": 0.5
+      },
+      {
+        "m": 7,
+        "N": 128,
+        "Z_N_2": 1.63715,
+        "H_N": 5.43315,
+        "exact_lambda_c": 0.30133,
+        "proved_upper_bound_4_over_2_plus_m": 0.44444
+      },
+      {
+        "m": 8,
+        "N": 256,
+        "Z_N_2": 1.64104,
+        "H_N": 6.12434,
+        "exact_lambda_c": 0.26795,
+        "proved_upper_bound_4_over_2_plus_m": 0.4
+      }
+    ],
+    "euler_product_sandwich": [
+      {
+        "layers": 1,
+        "sum_e": 0.25,
+        "bernoulli_lower": 0.75,
+        "exact_euler_prod": 0.75,
+        "reciprocal_upper": 0.8
+      },
+      {
+        "layers": 2,
+        "sum_e": 0.5,
+        "bernoulli_lower": 0.5,
+        "exact_euler_prod": 0.5625,
+        "reciprocal_upper": 0.6667
+      },
+      {
+        "layers": 3,
+        "sum_e": 0.75,
+        "bernoulli_lower": 0.25,
+        "exact_euler_prod": 0.4219,
+        "reciprocal_upper": 0.5714
+      },
+      {
+        "layers": 4,
+        "sum_e": 1.0,
+        "bernoulli_lower": 0.0,
+        "exact_euler_prod": 0.3164,
+        "reciprocal_upper": 0.5
+      },
+      {
+        "layers": 5,
+        "sum_e": 1.25,
+        "bernoulli_lower": -0.25,
+        "exact_euler_prod": 0.2373,
+        "reciprocal_upper": 0.4444
+      },
+      {
+        "layers": 6,
+        "sum_e": 1.5,
+        "bernoulli_lower": -0.5,
+        "exact_euler_prod": 0.178,
+        "reciprocal_upper": 0.4
+      }
+    ]
+  }
+}

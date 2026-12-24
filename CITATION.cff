@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, manuscript, or open-data validation scripts, please cite this work."
+title: "Zeta-Dirichlet Epidemic Network Theory: Truncated Riemann-Zeta Scale-Free Threshold Collapse, Euler-Product Intervention Layering, Abel Summation-by-Parts Rollout Bounds, and Weighted Cauchy-Schwarz Heterogeneity (Riemann-8K-Inspired Lean 4 Formalization and 2020-2024 Global Excess-Mortality Open-Data Validation)"
+type: software
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+version: "1.0.0"
+date-released: "2026-12-24"
+license: MIT
+repository-code: "https://github.com/sntntHb/epi-zeta-dirichlet-abel-pandemic-lean4"
+keywords:
+  - mathematical epidemiology
+  - Lean 4
+  - formal verification
+  - scale-free networks
+  - Riemann zeta partial sums
+  - Euler product
+  - Abel summation by parts
+  - Cauchy-Schwarz inequality
+  - excess mortality
+  - Riemann-8K inspired
