@@ -1,6 +1,6 @@
 # Zeta–Dirichlet Epidemic Network Theory (Lean 4 Formalization & 2020–2024 Open-Data Validation)
 
-[![Verify Lean 4](https://github.com/sntntHb/epi-zeta-dirichlet-abel-pandemic-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/epi-zeta-dirichlet-abel-pandemic-lean4/actions/workflows/verify.yml)
+[![Verify Lean 4](https://github.com/sntntHb/epi-zeta-dirichlet-abel-pandemic-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/epi-zeta-dirichlet-abel-pandemic-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25586856.svg)](https://doi.org/10.5281/zenodo.25586856)
 
 **Riemann-8K–inspired standalone Lean 4.36.0 formalization** of four analytic-number-theory–inspired pillars of mathematical epidemiology—truncated Riemann-zeta scale-free threshold collapse, Euler-product intervention layering, discrete Abel summation-by-parts rollout bounds, and weighted Cauchy–Schwarz heterogeneity—paired with live 2020–2024 global excess-mortality and vaccination open-data validation.
 
@@ -42,3 +42,7 @@ python3 scripts/generate_figures.py
 ## Scope & Limitations
 
 Machine-checked theorems establish deductive properties of idealized mathematical models and do **not** constitute a "Formal Resolution" of real-world pandemic control. The structured intermediate-lemma proof style is inspired methodologically by `Riemann-8K` (`waltonfuture/Riemann-8K`, Dec 2026); this repository is an independent mathematical epidemiology project and does not prove the Riemann Hypothesis.
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25586856`](https://doi.org/10.5281/zenodo.25586856)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25586855`](https://doi.org/10.5281/zenodo.25586855)
